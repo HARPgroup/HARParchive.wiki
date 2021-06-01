@@ -1,3 +1,3 @@
 Welcome to the HARParchive wiki!
 
-- [Coding Best Practices](coding_best_practices)
+- [Coding Best Practices](Coding-Best-Practices)
