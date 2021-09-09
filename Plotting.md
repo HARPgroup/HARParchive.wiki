@@ -1,1 +1,3 @@
-- Multi row/column graphs: https://www.statmethods.net/advgraphs/layout.html
+- Multi row/column graphs: 
+  - https://www.statmethods.net/advgraphs/layout.html
+  - https://www.datamentor.io/r-programming/subplot/
