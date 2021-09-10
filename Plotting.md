@@ -1,3 +1,5 @@
 - Multi row/column graphs: 
   - https://www.statmethods.net/advgraphs/layout.html
   - https://www.datamentor.io/r-programming/subplot/
+- Reset graphing parameters after issuing a "par" command
+  - `dev.off()` (see https://statisticsglobe.com/reset-par-to-default-values-in-r)
