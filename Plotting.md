@@ -3,3 +3,5 @@
   - https://www.datamentor.io/r-programming/subplot/
 - Reset graphing parameters after issuing a "par" command
   - `dev.off()` (see https://statisticsglobe.com/reset-par-to-default-values-in-r)
+- Labelling:
+  - Label all the points: https://www.statmethods.net/advgraphs/axes.html
