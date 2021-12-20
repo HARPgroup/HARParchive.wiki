@@ -7,7 +7,7 @@
   * data_functions.php
 
 **Code 1:** Code to look at differences in syntax when replacing "split" with "explode" and "ereg_replace" with "preg_replace".
-<pre>
+```
 <?php
 $s = "7|All (RW-Del),6|Read/Write,4|Read-Only,0|None:gpid:gpname::0";
 $d = split("\|", $s);
@@ -28,4 +28,4 @@ print("e: " . print_r($e,1) . "\n");
 print("e: " . print_r($f,1) . "\n");
 
 ?>
-</pre>
+```
