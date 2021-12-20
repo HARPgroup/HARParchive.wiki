@@ -1,12 +1,12 @@
 ### Installation
-# Get g77 compiler installed on your system 
-#- CentOS: <pre> sudo yum install compat-gcc-34-g77 </pre>
-#- Ubuntu: 
-#  - f77 seems to install by default when installing the standard gcc packages (see 
-#  - StackO: http://stackoverflow.com/questions/28068148/how-to-install-the-gnu-fortran-77-compiler-or-g77-on-ubuntu-14-04
-#  - Sean Elvidge: http://seanelvidge.com/2017/01/install-g77-on-ubuntu-14-04/
-# Download basic code: [http://ches.communitymodeling.org/models/CBPhase5/]
-# Choose an install directory and unpack the code
+ Get g77 compiler installed on your system 
+- CentOS: <pre> sudo yum install compat-gcc-34-g77 </pre>
+- Ubuntu: 
+  - f77 seems to install by default when installing the standard gcc packages (see 
+  - StackO: http://stackoverflow.com/questions/28068148/how-to-install-the-gnu-fortran-77-compiler-or-g77-on-ubuntu-14-04
+  - Sean Elvidge: http://seanelvidge.com/2017/01/install-g77-on-ubuntu-14-04/
+ Download basic code: [http://ches.communitymodeling.org/models/CBPhase5/]
+ Choose an install directory and unpack the code
 
 ### Libraries
 - [[Hspf_cbp_run|HSPF implementation by the Chesapeake Bay Program]]
