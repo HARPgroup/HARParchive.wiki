@@ -29,6 +29,14 @@ METEOROLOGY
 fjs8405xyz
 END METEOROLOGY
 ```
+- Atmospheric Depositions Files
+  - some are created withmet scripts:
+```
+PRECIP ATMOS DEPOSITION
+f611nsA902
+END PRECIP ATMOS DEPOSITION
+```
+
 - Land Use Areas:
   - In river simulation (land use is all simulated a 1.0 acres in land simulation)
   - Config file in config/control/river tells which file names to look for, in block “LAND USE”
