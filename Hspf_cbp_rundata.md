@@ -20,6 +20,15 @@ Model Configuration Files
   - Notes:
     - Southern Rivers seem to have been carried forward into this version of the model for basic PWATER (not so for cover, see below)
     - What else might be missing? Use “fgrep 51167” (Russell County) in param directories and if it shows up then southern rivers are there.  If not, generate base from Bedford (or some other).
+- Climate Files
+  - ./input/scenario/climate/met/[met scenario name]/met_B42027.wdm
+  - ./input/scenario/climate/met/fjs8405xyz/met_B42027.wdm
+  - Set this in the control files for land and river. i.e.:
+```
+METEOROLOGY
+fjs8405xyz
+END METEOROLOGY
+```
 - Land Use Areas:
   - In river simulation (land use is all simulated a 1.0 acres in land simulation)
   - Config file in config/control/river tells which file names to look for, in block “LAND USE”
