@@ -30,7 +30,8 @@ fjs8405xyz
 END METEOROLOGY
 ```
 - Atmospheric Depositions Files
-  - some are created withmet scripts:
+  - some are created with met scripts
+  - /opt/model/p53/p532c-sova/input/scenario/climate/prad/f611nsA902/prad_A42099.wdm
 ```
 PRECIP ATMOS DEPOSITION
 f611nsA902
@@ -38,7 +39,7 @@ END PRECIP ATMOS DEPOSITION
 ```
 
 - Land Use Areas:
-  - In river simulation (land use is all simulated a 1.0 acres in land simulation)
+  - In river simulation (land use is all simulated as 1.0 acres in land simulation)
   - Config file in config/control/river tells which file names to look for, in block “LAND USE”
     - Ex (current VA+southern rivers model): config/control/river/p53sova.con & config/control/river/p532cal_062211.con
     - 1985CALIBN040611 === file named “land_use_1985CALIBN040611.csv” 
