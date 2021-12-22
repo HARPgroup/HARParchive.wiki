@@ -1,11 +1,13 @@
 
 Model Configuration Files
-- Control files - these are the master list of files for model input
+- Create Control files - these are the master list of files for model input
   - River - config/control/river/[scenario].con
   - Land - config/control/land/[scenario].con
   - Note: a -.con file contains a number of references to config file name paths and may mix and match “parameter sets” (paramset), for example, the p532sova scenario uses the p532cal files for hydrologic and water quality parameters, but uses it’s own files for land cover and land use area
-
-- Runtime Segment Lists: these are for running the model
+- Create Directories for runtime data 
+  - Land: run/standard/make_land_directories.csh
+  - River:  run/standard/make_river_directories.csh
+- Runtime Segment Lists: these are for running the model, once created they are available for all scenarios
   - River - config/seglists/[segment group name].riv
   - Land - config/seglists/[segment group name].land
 
