@@ -22,6 +22,10 @@ Model Configuration Files
   - Notes:
     - Southern Rivers seem to have been carried forward into this version of the model for basic PWATER (not so for cover, see below)
     - What else might be missing? Use “fgrep 51167” (Russell County) in param directories and if it shows up then southern rivers are there.  If not, generate base from Bedford (or some other).
+
+
+### land control files
+- Example: config/control/land/p532sova_2021.con
 - Climate Files
   - ./input/scenario/climate/met/[met scenario name]/met_B42027.wdm
   - ./input/scenario/climate/met/fjs8405xyz/met_B42027.wdm
@@ -39,6 +43,15 @@ PRECIP ATMOS DEPOSITION
 f611nsA902
 END PRECIP ATMOS DEPOSITION
 ```
+### river control files
+- Example: config/control/land/p532sova_2021.con
+LAND SCENARIO
+LU  <-file--->***
+all p532sova_2021
+END LAND SCENARIO
+
+
+
 
 - Land Use Areas:
   - In river simulation (land use is all simulated as 1.0 acres in land simulation)
@@ -65,3 +78,5 @@ END PRECIP ATMOS DEPOSITION
       - MON-LZETPARM - monthly varying lower zone et coefficients
       - PWAT-STATE1 - initial state variables
       - MON-MANNING - monthly varying roughness coefficients
+
+
