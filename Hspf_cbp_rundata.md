@@ -45,12 +45,12 @@ END PRECIP ATMOS DEPOSITION
 ```
 ### river control files
 - Example: config/control/land/p532sova_2021.con
-LAND SCENARIO
-LU  <-file--->***
-all p532sova_2021
-END LAND SCENARIO
-
-
+- Sections:
+  - LAND SCENARIO - this tells us were the runoff comes from, so, theoretically, run_river could use a different land scenario?
+    - `LAND SCENARIO`
+    - `LU  <-file--->***`
+    - `all p532sova_2021`
+    - `END LAND SCENARIO`
 
 
 - Land Use Areas:
