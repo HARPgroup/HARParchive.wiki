@@ -35,6 +35,23 @@ METEOROLOGY
 fjs8405xyz
 END METEOROLOGY
 ```
+- All blocks in .con file 
+  - CROP COVER 
+  - DETS
+  - TOTAL FERTILIZER 
+  - MANURE
+  - LEGUME
+  - TOTAL UPTAKE
+  - MONTHLY FRACTION UPTAKE
+  - PRECIP ATMOS DEPOSITION
+  - METEOROLOGY
+  - PARAMETERS
+  - IOVARS
+  - GEOMETRY
+  - PER MODULES(PQUAL)
+  - PER MODULES (AGCHEM)
+  - PER MODULES (NITR)
+  - CALIBSCEN
 - Atmospheric Depositions Files
   - some are created with met scripts
   - /opt/model/p53/p532c-sova/input/scenario/climate/prad/f611nsA902/prad_A42099.wdm
